@@ -1,0 +1,7 @@
+//====================================================
+// Project   : Traffic Light Controller Using Verilog
+// Designed By : Mayur Prabhakar Joshilkar
+// Domain    : VLSI Design & RTL Design
+// Tool      : AMD Vivado 2025.2
+// Module    : Traffic_Light_Controller
+//====================================================
